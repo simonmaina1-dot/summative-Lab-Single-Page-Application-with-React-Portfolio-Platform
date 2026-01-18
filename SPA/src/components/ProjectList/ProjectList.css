@@ -1,0 +1,49 @@
+.project-list {
+  padding: 4rem 2rem;
+  background: #fafafa;
+}
+
+.projects-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 2rem;
+}
+
+.no-projects {
+  text-align: center;
+  padding: 4rem 2rem;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.no-projects svg {
+  width: 80px;
+  height: 80px;
+  color: #ccc;
+  margin-bottom: 1.5rem;
+}
+
+.no-projects h3 {
+  font-size: 1.5rem;
+  color: #1a1a2e;
+  margin: 0 0 0.75rem;
+}
+
+.no-projects p {
+  color: #666;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .project-list {
+    padding: 3rem 1rem;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
